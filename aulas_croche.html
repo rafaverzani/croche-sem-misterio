@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/style.css"> 
+    <link rel="shortcut icon" href="assets/imagens/icon_video.ico" type="image/x-icon">
+    <title>Aulas | Crochê Sem Mistério</title>
+</head>
+<body id="topo">
+    <header>
+        <h1>Crochê Sem Mistério</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="materiais_dicas.html">Materiais e dicas</a></li>
+                <li><a href="guia_pontos.html">Guia de Pontos</a></li>
+                <li><a href="aulas_croche.html" class="ativo">VideoAulas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <nav class="ancora-menu">
+            <p>Ir para: <a href="#video-aula">Assista à Aula</a> | <a href="#formulario-inscricao">Inscrição Oficina</a></p>
+        </nav>
+
+        <section id="video-aula" class="secao-flex">
+            <div class="texto">
+                <h2>Aperte o Play e Comece!</h2>
+                <p>Nesta aula prática, vamos "compilar" nosso primeiro projeto. Prepare sua agulha e o fio de sua preferência para acompanhar o passo a passo dos princiapis pontos do crochê, a unidade básica de qualquer algoritmo.</p>
+                <p><strong>Dica:</strong> Você pode diminuir a velocidade do vídeo nas configurações se precisar visualizar melhor o movimento do gancho.</p>
+            </div>
+            <div >
+                <iframe src="https://www.youtube.com/embed/ZQM1GS3uDz8?si=zakwYGd9sIpkfE-u" title="Tutorial de crochê para iniciantes" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <section id="formulario-inscricao">
+            <h2>Faça parte do nosso Clube de Crochê: </h2>
+            <p>Preencha os dados abaixo para receber materiais exclusivos do nosso clube de Crochê.</p>
+            
+            <form action="#" method="get" class="form-estilizado">
+                <div class="campo">
+                    <label for="nome">Nome Completo:</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+                </div>
+
+                <div class="campo">
+                    <label for="email">E-mail de Contato:</label>
+                    <input type="email" id="email" name="email" placeholder="exemplo@email.com" required>
+                </div>
+
+                <div class="campo">
+                    <label for="data-nasc">Data de Nascimento:</label>
+                    <input type="date" id="data-nasc" name="data-nasc">
+                </div>
+
+                <div class="campo">
+                    <label for="horas">Horas semanais para praticar:</label>
+                    <input type="number" id="horas" name="horas" min="1" max="40" value="5">
+                </div>
+
+                <div class="campo">
+                    <label for="experiencia">Nível de Experiência:</label>
+                    <select id="experiencia" name="experiencia">
+                        <option value="zero">Nunca peguei em uma agulha</option>
+                        <option value="basico">Sei o básico (correntinha)</option>
+                        <option value="intermediario">Já faço peças pequenas</option>
+                        <option value="pro">Mestra dos Amigurumis</option>
+                    </select>
+                </div>
+
+                <div class="campo-radio">
+                    <p>Já possui kit de materiais?</p>
+                    <input type="radio" id="sim" name="kit" value="sim">
+                    <label for="sim">Sim</label>
+                    <input type="radio" id="nao" name="kit" value="nao">
+                    <label for="nao">Não</label>
+                </div>
+
+                <div class="campo-check">
+                    <p>Quais temas você quer aprender? (Selecione todos)</p>
+                    <input type="checkbox" id="amigurumi" name="interesse" value="amigurumi">
+                    <label for="amigurumi">Amigurumi 3D</label><br>
+                    <input type="checkbox" id="roupas" name="interesse" value="roupas">
+                    <label for="roupas">Roupas e Acessórios</label><br>
+                    <input type="checkbox" id="decoracao" name="interesse" value="decoracao">
+                    <label for="decoracao">Decoração de Interiores</label>
+                </div>
+
+                <div class="campo">
+                    <label for="mensagem">Conte sua história com o crochê:</label>
+                    <textarea id="mensagem" name="mensagem" rows="4" placeholder="O que te motiva a aprender?"></textarea>
+                </div>
+
+                <button type="submit" class="botao-enviar">Enviar Inscrição</button>
+            </form>
+        </section>
+
+        <aside>
+            <h3>Prepare seu Ambiente</h3>
+            <p>Antes de começar o vídeo, certifique-se de estar em um local bem iluminado e com uma cadeira confortável!</p>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Rafaela Faverzani. <a href="#topo">Voltar ao topo</a></p>
+        <p>Redes Sociais: <a href="https://www.instagram.com/rafaverzani" target="_blank">Instagram</a></p>
+    </footer>
+</body>
+</html> 
