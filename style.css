@@ -1,0 +1,261 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Montserrat:wght@300;400;600&display=swap');
+
+:root {
+    --rosa-primario: #d48e9b; 
+    --rosa-claro: #eec2c2; 
+    --creme-fundo: #fdfaf7;   
+    --marrom-texto: #4a3f35; 
+    --branco: #ffffff;
+    --sombra: 0 4px 15px rgba(0,0,0,0.05);
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--creme-fundo);
+    font-family: 'Montserrat', sans-serif;
+    color: var(--marrom-texto);
+    line-height: 1.6;
+}
+p{
+    text-align: justify;
+}
+
+header {
+    background: var(--branco);
+    padding: 2.5rem 1rem;
+    text-align: center;
+    border-bottom: 3px solid var(--rosa-claro);
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem;/*Em relacao ao resto do site*/
+    color: var(--rosa-primario);
+    margin-bottom: 1rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--marrom-texto);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1.5px;/*espaço entre cada letra*/
+    transition: 0.4s ease; /*tempo para a aba mudar de cor*/
+}
+
+nav a:hover, nav a.ativo {
+    color: var(--rosa-primario);
+}
+nav a.ativo {
+    border-bottom: 2px solid var(--rosa-primario);
+    padding-bottom: 5px;
+}
+main {
+    max-width: 1100px;
+    margin: 0 auto;/*/centralizar*/
+    padding: 40px 20px;
+}
+.ancora-menu {
+    background-color: var(--rosa-claro);
+    padding: 12px;
+    text-align: center;
+    margin-bottom: 3rem;/*Espaçamento externo inferior.*/
+    border-radius: 50px;
+}
+
+.ancora-menu a {
+    color: var(--marrom-texto);
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 12px;
+    font-size: 0.9rem;
+}
+.secao-flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;/*distribui os elementos em um container flex, colocando o primeiro no início, o último no final*/ 
+    gap: 60px;/*distancia das seccoes */
+    margin-bottom: 80px;
+}
+.secao-flex:nth-of-type(even) {
+    flex-direction: row-reverse; /*zig-zag imagens e texto*/
+}
+
+.texto {
+    flex: 2; 
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    color: var(--rosa-primario);
+    margin-bottom: 1.5rem;
+}
+.imagem {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+img {
+    width: 100%;
+    max-width: 400px;
+    height: 300px;/*pixel fixo*/    
+    object-fit: cover;/*não deixa a imagem esticar*/
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+section {
+    margin-bottom: 50px;
+    padding: 20px 0; 
+}
+table {
+    width: 100%;
+    border-collapse: collapse;/*tira o espaço duplo*/
+    margin: 2rem 0;
+    background: var(--branco);
+    border-radius: 15px;
+    overflow: hidden;/*respeita a forma arredondada*/
+    box-shadow: var(--sombra);
+}
+
+th, td {
+    padding: 18px;
+    text-align: left;
+    border-bottom: 1px solid var(--creme-fundo);
+}
+
+th {
+    background-color: var(--rosa-primario);
+    color: var(--branco);
+    text-transform: uppercase;
+}
+.grid-pontos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+
+
+tr:hover {
+    background-color: #fcf8f8;
+}
+ul, ol {
+    margin: 1.5rem 0;
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+aside {
+    background-color: #f3e5e5;
+    padding: 2.5rem;
+    border-radius: 25px;
+    border: 2px dashed var(--rosa-primario);
+    margin: 3rem 0;
+}
+
+aside h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--rosa-primario);
+    margin-bottom: 1rem;
+}
+@media (max-width: 768px) {
+    .secao-flex, .secao-flex:nth-of-type(even) {
+        flex-direction: column; /* Tudo vira uma coluna no celular */
+        text-align: center;
+        gap: 30px;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+
+footer {
+    text-align: center;
+    padding: 4rem 1rem;
+    background-color: var(--marrom-texto);
+    color: var(--creme-fundo);
+}
+
+footer a {
+    color: var(--rosa-claro);
+    text-decoration: none;
+}
+
+.simbolo {
+    display: inline-block; /* permite padding e borda */
+    margin-top: 8px;
+    padding: 5px 10px;
+    font-size: 0.8rem;
+    background-color: var(--rosa-claro);
+    color: var(--marrom-texto);
+    border-radius: 12px;
+    font-weight: 600;
+}
+
+.form-estilizado {
+    background-color: var(--branco);
+    padding: 20px;
+    border: 2px solid var(--rosa-claro); 
+    border-radius: 10px;
+    margin-top: 20px;
+    color: var(--marrom-texto);
+}
+.campo {
+    margin-bottom: 15px;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.campo input, 
+.campo select, 
+.campo textarea {
+    width: 100%; 
+    padding: 8px;
+    border: 1px solid var(--marrom-texto);
+    border-radius: 5px;
+}
+
+.campo-radio input, .campo-check input {
+    margin-right: 5px;
+}
+.botao-enviar {
+    background-color: var(--rosa-primario);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 1rem;
+}
+
+.botao-enviar:hover {
+    background-color: #b3717d; /* Apenas escurece um pouco no mouse */
+}
